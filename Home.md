@@ -10,7 +10,7 @@ Pasar en limpio las consignas, asignar tareas, etc., no sirve de mucho sin una b
 
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
 
-**_Sí, se ha cometido una infracción a los datos personales de los dueños de las mascotas._**
+**_Sí, se ha cometido una infracción a los datos personales de los dueños de las mascotas, principalmente en la publicación del teléfono, ya que no sería un dato de carácter público como el nombre DNI (CUIL) y dirección, asi mismo la no solicitud de consentimiento ya atenta contra la normativa vigente._**
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
